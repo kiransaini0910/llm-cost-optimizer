@@ -15,3 +15,16 @@ export interface ModelInfo {
     sourceUrl: string;
     checkedOn: string;
 }
+
+export interface WorkloadLine {
+    id: string;
+    label: string;
+    modelId: string;
+    requestsPerMonth: number;
+    avgInputTokens: number;
+    avgOutputTolens: number;
+    task: TaskType;
+    quality: QualityNeed;
+    repeatedPerfixShare: number;
+    batchableShare: number;
+}
